@@ -72,7 +72,7 @@ Ejecuta desde Xcode en un simulador o dispositivo.
 
 - [x] Fase 0 — Esqueleto KMP (Android + iOS) que compila
 - [x] Fase 1 — Dominio de audiencias + SQLDelight + Koin
-- [ ] Fase 2 — Clima con Ktor (Open-Meteo)
-- [ ] Fase 3 — Lista, filtros y detalle (Master-Detail)
+- [x] Fase 2 — Clima con Ktor (Open-Meteo)
+- [x] Fase 3 — Lista, filtros y detalle (Master-Detail)
 - [ ] Fase 4 — Pruebas y pulido
 - [ ] Fase 5 — README final y video de sustentación
