@@ -2,15 +2,16 @@ package com.audiencias.movil.presentation.screens
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
-import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.safeDrawingPadding
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.FilterChip
@@ -70,6 +71,7 @@ fun HearingListScreen(viewModel: HearingListViewModel = koinViewModel()) {
 /**
  * UI sin estado: solo dibuja lo que recibe y reporta eventos.
  */
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun HearingListContent(
     uiState: HearingListUiState,
@@ -81,7 +83,11 @@ fun HearingListContent(
     onRetry: () -> Unit,
     onHearingClick: (Hearing) -> Unit,
 ) {
-    Column(modifier = Modifier.fillMaxSize()) {
+    Column(
+        modifier = Modifier
+            .fillMaxSize()
+            .safeDrawingPadding(),
+    ) {
         Column(modifier = Modifier.padding(horizontal = 16.dp, vertical = 12.dp)) {
             Text(
                 text = "Audiencias Móvil",
@@ -127,8 +133,11 @@ fun HearingListContent(
 
             Spacer(Modifier.height(8.dp))
 
-            LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                items(HearingStatus.filters) { status ->
+            FlowRow(
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                verticalArrangement = Arrangement.spacedBy(4.dp),
+            ) {
+                HearingStatus.filters.forEach { status ->
                     FilterChip(
                         selected = statusFilter == status,
                         onClick = { onStatusFilterChange(status) },
