@@ -5,6 +5,7 @@ plugins {
     alias(libs.plugins.androidMultiplatformLibrary)
     alias(libs.plugins.composeMultiplatform)
     alias(libs.plugins.composeCompiler)
+    alias(libs.plugins.kotlinSerialization)
     alias(libs.plugins.sqldelight)
 }
 
@@ -51,6 +52,9 @@ kotlin {
 
             // SQLDelight: native Android driver
             implementation(libs.sqldelight.android.driver)
+
+            // Ktor: HTTP engine for Android
+            implementation(libs.ktor.client.okhttp)
         }
         commonMain.dependencies {
             implementation(libs.compose.runtime)
@@ -70,13 +74,23 @@ kotlin {
 
             // SQLDelight: queries as Flow
             implementation(libs.sqldelight.coroutines.extensions)
+
+            // Ktor: HTTP client + JSON
+            implementation(libs.ktor.client.core)
+            implementation(libs.ktor.client.content.negotiation)
+            implementation(libs.ktor.serialization.kotlinx.json)
+            implementation(libs.kotlinx.serialization.json)
         }
         iosMain.dependencies {
             // SQLDelight: native iOS driver
             implementation(libs.sqldelight.native.driver)
+
+            // Ktor: HTTP engine for iOS
+            implementation(libs.ktor.client.darwin)
         }
         commonTest.dependencies {
             implementation(libs.kotlin.test)
+            implementation(libs.ktor.client.mock)
         }
         getByName("androidHostTest").dependencies {
             // SQLDelight: in-memory SQLite database for tests
