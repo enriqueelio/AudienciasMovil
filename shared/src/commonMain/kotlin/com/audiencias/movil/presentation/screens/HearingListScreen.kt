@@ -95,7 +95,7 @@ fun HearingListContent(
                 fontWeight = FontWeight.Bold,
             )
             Text(
-                text = "Agenda judicial · Cochabamba",
+                text = "Agenda judicial · Trinidad",
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )

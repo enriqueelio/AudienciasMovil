@@ -58,16 +58,16 @@ class InMemoryHearingRepository(
         val sampleHearings: List<Hearing> = listOf(
             Hearing(
                 id = "HEAR-001",
-                code = "AUD-2026-CBB-018",
-                court = "Juzgado Público Civil 2º - Cochabamba",
+                code = "AUD-2026-BEN-018",
+                court = "Juzgado Público Civil 2º - Trinidad",
                 dateTime = "2026-12-10T09:30",
                 location = "Presencial - Sala 3",
                 status = HearingStatus.SCHEDULED,
             ),
             Hearing(
                 id = "HEAR-002",
-                code = "AUD-2026-CBB-019",
-                court = "Juzgado Público de Familia 1º - Cochabamba",
+                code = "AUD-2026-BEN-019",
+                court = "Juzgado Público de Familia 1º - Trinidad",
                 dateTime = "2026-12-10T11:00",
                 location = "Virtual - Sala 2",
                 status = HearingStatus.IN_PROGRESS,

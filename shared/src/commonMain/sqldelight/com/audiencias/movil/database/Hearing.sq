@@ -12,12 +12,12 @@ CREATE TABLE HearingEntity (
 -- Datos iniciales: se insertan una sola vez, al crear la base de datos.
 INSERT INTO HearingEntity (id, code, court, dateTime, location, status)
 VALUES
-('HEAR-001', 'AUD-2026-CBB-018', 'Juzgado Público Civil 2º - Cochabamba', '2026-12-10T09:30', 'Presencial - Sala 3', 'Programada'),
-('HEAR-002', 'AUD-2026-CBB-019', 'Juzgado Público de Familia 1º - Cochabamba', '2026-12-10T11:00', 'Virtual - Sala 2', 'En Curso'),
+('HEAR-001', 'AUD-2026-BEN-018', 'Juzgado Público Civil 2º - Trinidad', '2026-12-10T09:30', 'Presencial - Sala 3', 'Programada'),
+('HEAR-002', 'AUD-2026-BEN-019', 'Juzgado Público de Familia 1º - Trinidad', '2026-12-10T11:00', 'Virtual - Sala 2', 'En Curso'),
 ('HEAR-003', 'AUD-2026-LPZ-045', 'Tribunal de Sentencia Penal 3º - La Paz', '2026-12-11T08:15', 'Presencial - Sala 1', 'Programada'),
 ('HEAR-004', 'AUD-2026-SCZ-031', 'Juzgado Público Civil 5º - Santa Cruz', '2026-12-09T15:00', 'Presencial - Sala 4', 'Finalizada'),
 ('HEAR-005', 'AUD-2026-ORU-012', 'Juzgado de Trabajo y Seguridad Social 2º - Oruro', '2026-12-12T10:45', 'Virtual - Sala 1', 'Suspendida'),
-('HEAR-006', 'AUD-2026-CBB-022', 'Juzgado de Instrucción Penal 4º - Cochabamba', '2026-12-11T16:30', 'Presencial - Sala 2', 'Programada');
+('HEAR-006', 'AUD-2026-BEN-022', 'Juzgado de Instrucción Penal 4º - Trinidad', '2026-12-11T16:30', 'Presencial - Sala 2', 'Programada');
 
 selectAll:
 SELECT * FROM HearingEntity

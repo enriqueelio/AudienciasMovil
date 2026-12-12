@@ -11,14 +11,14 @@ de audiencias judiciales, con un bloque informativo del clima en vivo.
 
 | Nombre completo | Distrito |
 | --- | --- |
-| _Completar_ | _Completar_ |
-| _Completar_ | _Completar_ |
-| _Completar_ | _Completar_ |
+| Luis Enrique Elio Marin | Beni |
+| Marcos Rosas Callau | Beni |
+| Danna Jimenez | Tarija |
 
 ## API pública utilizada
 
 [Open-Meteo](https://open-meteo.com/) — clima actual, gratuita y sin API key.
-Endpoint: `https://api.open-meteo.com/v1/forecast?latitude=-17.39&longitude=-66.16&current_weather=true`
+Endpoint: `https://api.open-meteo.com/v1/forecast?latitude=-14.83&longitude=-64.9&current_weather=true` (Trinidad, Beni)
 
 ## Stack técnico
 
@@ -68,11 +68,18 @@ Ejecuta desde Xcode en un simulador o dispositivo.
 ./gradlew :shared:testAndroidHostTest
 ```
 
+## Documentación de entrega
+
+- [Guía de defensa](docs/GUIA-DEFENSA.md) — arquitectura, flujos, demo y preguntas probables.
+- [Guion del video](docs/GUION-VIDEO.md) — reparto por integrante y narración escena por escena.
+- [Documento de entrega (PDF)](docs/Entrega-Proyecto-Final-Audiencias-Movil.pdf) — portada, enlaces y evidencia de la rúbrica.
+- [Resumen de defensa (PDF, 1 página)](docs/Resumen-Defensa-Una-Pagina.pdf) — hoja imprimible con demo, reparto y respuestas clave.
+
 ## Estado del proyecto
 
 - [x] Fase 0 — Esqueleto KMP (Android + iOS) que compila
 - [x] Fase 1 — Dominio de audiencias + SQLDelight + Koin
 - [x] Fase 2 — Clima con Ktor (Open-Meteo)
 - [x] Fase 3 — Lista, filtros y detalle (Master-Detail)
-- [ ] Fase 4 — Pruebas y pulido
-- [ ] Fase 5 — README final y video de sustentación
+- [x] Fase 4 — Pruebas y pulido
+- [ ] Fase 5 — Video de sustentación (README final listo)

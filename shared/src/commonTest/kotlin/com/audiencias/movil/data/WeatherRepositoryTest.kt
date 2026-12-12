@@ -22,8 +22,8 @@ class WeatherRepositoryTest {
     fun parses_current_weather_from_open_meteo() = runBlocking {
         val engine = MockEngine { request ->
             assertEquals("api.open-meteo.com", request.url.host)
-            assertEquals("-17.39", request.url.parameters["latitude"])
-            assertEquals("-66.16", request.url.parameters["longitude"])
+            assertEquals("-14.83", request.url.parameters["latitude"])
+            assertEquals("-64.9", request.url.parameters["longitude"])
             respond(
                 content = """{"current_weather":{"temperature":18.5,"windspeed":7.2,"weathercode":3,"is_day":1}}""",
                 status = HttpStatusCode.OK,
@@ -38,7 +38,7 @@ class WeatherRepositoryTest {
 
         val weather = KtorWeatherRepository(WeatherApi(client)).getCurrentWeather()
 
-        assertEquals("Cochabamba", weather.city)
+        assertEquals("Trinidad", weather.city)
         assertEquals(18.5, weather.temperatureCelsius)
         assertEquals(7.2, weather.windSpeedKmh)
         assertEquals(3, weather.weatherCode)

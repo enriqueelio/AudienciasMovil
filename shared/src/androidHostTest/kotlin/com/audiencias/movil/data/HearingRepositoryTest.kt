@@ -42,10 +42,10 @@ class HearingRepositoryTest {
 
     @Test
     fun search_by_code_ignores_case() = runBlocking {
-        val hearings = repository.searchHearings("cbb").first()
+        val hearings = repository.searchHearings("ben").first()
 
         assertEquals(
-            listOf("AUD-2026-CBB-018", "AUD-2026-CBB-019", "AUD-2026-CBB-022"),
+            listOf("AUD-2026-BEN-018", "AUD-2026-BEN-019", "AUD-2026-BEN-022"),
             hearings.map { it.code },
         )
     }
@@ -73,7 +73,7 @@ class HearingRepositoryTest {
 
     @Test
     fun query_and_status_are_combined() = runBlocking {
-        val hearings = repository.searchHearings("cochabamba", HearingStatus.SCHEDULED).first()
+        val hearings = repository.searchHearings("trinidad", HearingStatus.SCHEDULED).first()
 
         assertEquals(listOf("HEAR-001", "HEAR-006"), hearings.map { it.id })
     }

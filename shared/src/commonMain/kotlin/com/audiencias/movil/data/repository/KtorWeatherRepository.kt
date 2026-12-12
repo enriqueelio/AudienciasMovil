@@ -7,7 +7,7 @@ import com.audiencias.movil.domain.repository.WeatherRepository
 
 /**
  * Consume Open-Meteo y mapea la respuesta al modelo de dominio.
- * Coordenadas fijas: Cochabamba (-17.39, -66.16).
+ * Coordenadas fijas: Trinidad, Beni (-14.83, -64.9).
  */
 class KtorWeatherRepository(private val api: WeatherApi) : WeatherRepository {
 
@@ -23,8 +23,8 @@ class KtorWeatherRepository(private val api: WeatherApi) : WeatherRepository {
     }
 
     private companion object {
-        const val CITY = "Cochabamba"
-        const val LATITUDE = -17.39
-        const val LONGITUDE = -66.16
+        const val CITY = "Trinidad"
+        const val LATITUDE = -14.83
+        const val LONGITUDE = -64.9
     }
 }
