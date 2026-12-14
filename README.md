@@ -68,13 +68,6 @@ Ejecuta desde Xcode en un simulador o dispositivo.
 ./gradlew :shared:testAndroidHostTest
 ```
 
-## Documentación de entrega
-
-- [Guía de defensa](docs/GUIA-DEFENSA.md) — arquitectura, flujos, demo y preguntas probables.
-- [Guion del video](docs/GUION-VIDEO.md) — reparto por integrante y narración escena por escena.
-- [Documento de entrega (PDF)](docs/Entrega-Proyecto-Final-Audiencias-Movil.pdf) — portada, enlaces y evidencia de la rúbrica.
-- [Resumen de defensa (PDF, 1 página)](docs/Resumen-Defensa-Una-Pagina.pdf) — hoja imprimible con demo, reparto y respuestas clave.
-
 ## Estado del proyecto
 
 - [x] Fase 0 — Esqueleto KMP (Android + iOS) que compila
