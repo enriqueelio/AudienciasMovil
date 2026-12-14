@@ -52,7 +52,7 @@ shared/src/commonMain/kotlin/com/audiencias/movil/
 ./gradlew :androidApp:assembleDebug
 ```
 
-O abre el proyecto en Android Studio y ejecuta la configuración `androidApp`.
+Abre el proyecto en Android Studio y ejecuta la configuración `androidApp`.
 
 ### iOS
 
@@ -60,7 +60,7 @@ O abre el proyecto en Android Studio y ejecuta la configuración `androidApp`.
 open iosApp/iosApp.xcodeproj
 ```
 
-Ejecuta desde Xcode en un simulador o dispositivo.
+Ejecutar desde Xcode en un simulador o dispositivo.
 
 ## Pruebas
 
@@ -68,11 +68,3 @@ Ejecuta desde Xcode en un simulador o dispositivo.
 ./gradlew :shared:testAndroidHostTest
 ```
 
-## Estado del proyecto
-
-- [x] Fase 0 — Esqueleto KMP (Android + iOS) que compila
-- [x] Fase 1 — Dominio de audiencias + SQLDelight + Koin
-- [x] Fase 2 — Clima con Ktor (Open-Meteo)
-- [x] Fase 3 — Lista, filtros y detalle (Master-Detail)
-- [x] Fase 4 — Pruebas y pulido
-- [ ] Fase 5 — Video de sustentación (README final listo)
